@@ -1,0 +1,14 @@
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\bin\Debug\net9.0-windows\TestApp.exe
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\bin\Debug\net9.0-windows\TestApp.deps.json
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\bin\Debug\net9.0-windows\TestApp.runtimeconfig.json
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\bin\Debug\net9.0-windows\TestApp.dll
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\bin\Debug\net9.0-windows\TestApp.pdb
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\TestApp.GeneratedMSBuildEditorConfig.editorconfig
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\TestApp.AssemblyInfoInputs.cache
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\TestApp.AssemblyInfo.cs
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\TestApp.csproj.CoreCompileInputs.cache
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\TestApp.dll
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\refint\TestApp.dll
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\TestApp.pdb
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\TestApp.genruntimeconfig.cache
+\\PC-MAIN\ws-students\dan.lipin\Desktop\C#dan\kt3\TestApp\obj\Debug\net9.0-windows\ref\TestApp.dll
